@@ -42,3 +42,14 @@ void initTabRand(int tab[TAILLE_MAX], int *n)
     *n = taille_logique;
 }
 
+
+int sommeTab(int tab[TAILLE_MAX], int n)
+{
+    int somme =0;
+    for (int i = 0; i < n; ++i)
+    {
+        somme+=tab[i];
+    }
+
+    return somme;
+}
