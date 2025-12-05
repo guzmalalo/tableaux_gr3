@@ -12,6 +12,9 @@ void initTabRand(int tab[TAILLE_MAX], int *n);
 // EXO 1301
 int sommeTab(int tab[TAILLE_MAX], int n);
 
+// EXO 1302
+int maxTab(int tab[TAILLE_MAX], int n);
+
 
 
 

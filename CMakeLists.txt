@@ -8,3 +8,6 @@ add_executable(EXO1300 main_1300.c tab.c tab.h)
 
 # EXO 1301
 add_executable(EXO1301 main_1301.c tab.c tab.h)
+
+# EXO 1302
+add_executable(EXO1302 main_1302.c tab.c tab.h)

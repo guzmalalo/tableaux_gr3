@@ -53,3 +53,19 @@ int sommeTab(int tab[TAILLE_MAX], int n)
 
     return somme;
 }
+
+
+int maxTab(int tab[TAILLE_MAX], int n)
+{
+    if (n<=0) return 0;
+
+    int max = tab[0];
+
+    for (int i = 0; i < n; ++i) {
+        if (tab[i] > max) {
+            max = tab[i];
+        }
+    }
+
+    return max;
+}
